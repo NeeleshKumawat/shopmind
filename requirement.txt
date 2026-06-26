@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langgraph
+mcp
+sqlalchemy
+psycopg2-binary
+pgvector
+sentence-transformers
+python-dotenv
+pydantic
+pypdf
