@@ -13,3 +13,6 @@ sentence-transformers
 python-dotenv
 pydantic
 pypdf
+langchain-postgres
+langchain-huggingface
+streamlit

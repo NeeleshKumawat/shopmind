@@ -1,0 +1,52 @@
+ShopMind AI - Discount & Coupon Guide
+=======================================
+
+ACTIVE COUPON CODES
+
+SAVE10:
+- 10% off your entire order
+- Valid on all products except Final Sale items
+- Minimum order value: $30
+- Cannot be combined with other offers
+- Valid for all customer tiers
+
+SUMMER20:
+- 20% off on Clothing and Sports categories only
+- Minimum order value: $50
+- Valid June 1 to August 31
+- One use per customer
+
+WELCOME15:
+- 15% off first order for new customers
+- Valid on all products
+- No minimum order value
+- Automatically applied at first checkout
+
+GOLD10:
+- Additional 10% off for Gold tier customers
+- Valid on Electronics only
+- Can be stacked with SAVE10 for Gold members only
+
+HOW COUPONS WORK
+1. Add items to your cart
+2. Proceed to checkout
+3. Enter coupon code in the Promo Code field
+4. Click Apply
+5. Discount reflects in order total immediately
+
+COUPON RULES
+- One coupon per order (except GOLD10 stacking rule)
+- Coupons apply to product price only, not shipping
+- Expired coupons cannot be reactivated
+- Coupon value not redeemable for cash
+- ShopMind reserves the right to cancel orders using fraudulent coupons
+
+LOYALTY DISCOUNTS (automatic, no code needed)
+- Silver tier: 5% on orders above $100
+- Gold tier: 10% on all orders always
+
+SEASONAL SALES
+- Black Friday: up to 50% off sitewide
+- Christmas Sale: up to 40% off
+- Summer Sale: 20-30% off Clothing and Sports
+- Back to School: 15% off Books and Electronics

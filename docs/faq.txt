@@ -1,0 +1,93 @@
+ShopMind AI - Frequently Asked Questions
+=========================================
+
+ORDERS & PAYMENTS
+
+Q: What payment methods do you accept?
+A: We accept Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay, 
+and ShopMind Store Credit. All transactions are secured with SSL encryption.
+
+Q: Can I modify my order after placing it?
+A: Orders can be modified within 1 hour of placement. After that, 
+the order enters processing and cannot be changed. Contact support immediately.
+
+Q: Can I cancel my order?
+A: Orders can be cancelled within 2 hours of placement for a full refund. 
+After 2 hours, the order may have already been processed for shipping.
+
+Q: Why was my payment declined?
+A: Common reasons include incorrect card details, insufficient funds, 
+or bank security blocks. Try a different payment method or contact your bank.
+
+Q: Is it safe to save my card details?
+A: Yes. We use PCI-DSS compliant payment processing. 
+Card details are encrypted and never stored on our servers directly.
+
+SHIPPING & DELIVERY
+
+Q: How do I track my order?
+A: Once shipped, you receive a tracking number via email. 
+Use it on our website or the carrier's website for real-time updates.
+
+Q: My order shows delivered but I haven't received it?
+A: Check with neighbors and building reception first. 
+If not found within 24 hours, contact support@shopmind.ai with your order number.
+
+Q: Do you deliver on weekends?
+A: Standard and Express shipping deliver Monday-Saturday. 
+Overnight shipping is Monday-Friday only.
+
+Q: Can I change my delivery address after ordering?
+A: Address can be changed within 1 hour of ordering. 
+After that, contact support and we will try to intercept the shipment.
+
+RETURNS & REFUNDS
+
+Q: How do I start a return?
+A: Log into your account, go to Orders, select the item, and click Return Item. 
+Print the prepaid label and drop it off at any authorized location.
+
+Q: How long do refunds take?
+A: Refunds are processed within 2 business days of receiving the return. 
+Credit card refunds take 5-7 additional business days to appear.
+
+Q: Can I return a gift?
+A: Yes. Gift returns receive store credit equal to the item value. 
+You will need the order number from the gift receipt.
+
+Q: What if my item arrives damaged?
+A: Report within 48 hours with photos to support@shopmind.ai. 
+We will send a replacement or issue a full refund immediately.
+
+PRODUCTS & INVENTORY
+
+Q: Are all products genuine and authentic?
+A: Yes. ShopMind AI only sells 100% authentic products directly from 
+authorized distributors and brand partners.
+
+Q: What does out of stock mean?
+A: The item is temporarily unavailable. Click Notify Me to get an email 
+when the item is back in stock. Most items restock within 7-14 days.
+
+Q: Do prices include taxes?
+A: Prices shown exclude taxes. Applicable taxes are calculated at checkout 
+based on your delivery address.
+
+ACCOUNT & LOYALTY
+
+Q: What are the customer tier benefits?
+A: Standard: free shipping over $50.
+Silver: free shipping over $30, early sale access.
+Gold: free shipping always, priority support, exclusive discounts, birthday bonus.
+
+Q: How do I become a Gold tier customer?
+A: Spend $1000 or more in a calendar year to achieve Gold status. 
+Gold status is maintained by spending $800 or more the following year.
+
+Q: How do I use a coupon code?
+A: Enter the coupon code at checkout in the Promo Code field. 
+Discount is applied automatically. Only one coupon per order.
+
+Q: Can I combine coupon codes?
+A: No. Only one coupon code can be used per order. 
+Coupons cannot be combined with other promotions.
